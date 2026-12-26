@@ -1,0 +1,102 @@
+[
+  {
+    "request": {
+      "task": "sensors",
+      "low": -20,
+      "high": 50,
+      "limit": 0.2,
+      "budget": 50,
+      "due": 30,
+      "raw": "",
+      "filename": "TI 温度传感器规格书",
+      "group": 0,
+      "amount": 2,
+      "custom": false,
+      "required": false
+    },
+    "strategy": "direct",
+    "time": 1798307107728,
+    "parentTime": 1798307005577,
+    "model": "qwen3:8b",
+    "content": "{\n  \"rows\": [\n    {\n      \"name\": \"TMP116\",\n      \"max\": 0.2,\n      \"verdict\": \"符合\"\n    },\n    {\n      \"name\": \"TMP116N\",\n      \"max\": 0.3,\n      \"verdict\": \"不满足要求\"\n    },\n    {\n      \"name\": \"TMP117\",\n      \"max\": 0.1,\n      \"verdict\": \"符合\"\n    }\n  ]\n}",
+    "elapsedMs": 2558,
+    "promptTokens": 730,
+    "outputTokens": 106,
+    "loadMs": 3
+  },
+  {
+    "request": {
+      "task": "sensors",
+      "low": -20,
+      "high": 50,
+      "limit": 0.2,
+      "budget": 50,
+      "due": 30,
+      "raw": "",
+      "filename": "TI 温度传感器规格书",
+      "group": 0,
+      "amount": 2,
+      "custom": false,
+      "required": false
+    },
+    "strategy": "evidence",
+    "time": 1798307111811,
+    "parentTime": 1798307009257,
+    "model": "qwen3:8b",
+    "content": "{\n  \"rows\": [\n    {\n      \"name\": \"TMP116\",\n      \"basis\": \"[-40,125,0.4]\",\n      \"max\": 0.4,\n      \"verdict\": \"不满足要求\"\n    },\n    {\n      \"name\": \"TMP116N\",\n      \"basis\": \"[-40,125,0.4]\",\n      \"max\": 0.4,\n      \"verdict\": \"不满足要求\"\n    },\n    {\n      \"name\": \"TMP117\",\n      \"basis\": \"[-40,100,0.2]\",\n      \"max\": 0.2,\n      \"verdict\": \"符合\"\n    }\n  ]\n}",
+    "elapsedMs": 4075,
+    "promptTokens": 927,
+    "outputTokens": 159,
+    "loadMs": 3
+  },
+  {
+    "request": {
+      "task": "aggregate",
+      "low": -20,
+      "high": 50,
+      "limit": 0.2,
+      "budget": 50,
+      "due": 30,
+      "raw": "项目,材料,数量\n机翼,碳杆,6\n机身,连接件,4\n尾翼,碳杆,2\n机翼,连接件,8\n机身,碳杆,3\n尾翼,连接件,2\n起落架,螺丝,6",
+      "filename": "示例数据.csv",
+      "group": 0,
+      "amount": 2,
+      "custom": false,
+      "required": false
+    },
+    "strategy": "direct",
+    "time": 1798307114090,
+    "parentTime": 1798307016938,
+    "model": "qwen3:8b",
+    "content": "{\n  \"rows\": [\n    {\n      \"name\": \"机翼\",\n      \"sum\": 14,\n      \"count\": 2\n    },\n    {\n      \"name\": \"尾翼\",\n      \"sum\": 4,\n      \"count\": 2\n    },\n    {\n      \"name\": \"机身\",\n      \"sum\": 4,\n      \"count\": 1\n    },\n    {\n      \"name\": \"起落架\",\n      \"sum\": 6,\n      \"count\": 1\n    }\n  ]\n}",
+    "elapsedMs": 2270,
+    "promptTokens": 623,
+    "outputTokens": 115,
+    "loadMs": 3
+  },
+  {
+    "request": {
+      "task": "aggregate",
+      "low": -20,
+      "high": 50,
+      "limit": 0.2,
+      "budget": 50,
+      "due": 30,
+      "raw": "项目,材料,数量\n机翼,碳杆,6\n机身,连接件,4\n尾翼,碳杆,2\n机翼,连接件,8\n机身,碳杆,3\n尾翼,连接件,2\n起落架,螺丝,6",
+      "filename": "示例数据.csv",
+      "group": 0,
+      "amount": 2,
+      "custom": false,
+      "required": false
+    },
+    "strategy": "evidence",
+    "time": 1798307116490,
+    "parentTime": 1798307019946,
+    "model": "qwen3:8b",
+    "content": "{\n  \"rows\": [\n    {\n      \"name\": \"机翼\",\n      \"sum\": 14,\n      \"count\": 2\n    },\n    {\n      \"name\": \"机身\",\n      \"sum\": 7,\n      \"count\": 2\n    },\n    {\n      \"name\": \"尾翼\",\n      \"sum\": 4,\n      \"count\": 2\n    },\n    {\n      \"name\": \"起落架\",\n      \"sum\": 6,\n      \"count\": 1\n    }\n  ],\n  \"basis\": \"全部计入。\"\n}",
+    "elapsedMs": 2392,
+    "promptTokens": 652,
+    "outputTokens": 124,
+    "loadMs": 3
+  }
+]

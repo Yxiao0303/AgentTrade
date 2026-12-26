@@ -1,0 +1,24 @@
+# Local drafts, old demos, competition materials and browser traces stay private.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/AgentTrade_V3.html
+!/启动AgentTrade_V3.cmd
+!/v3/
+!/docs/
+/docs/*
+!/docs/preview.png
+!/docs/AgentTrade_V3.xlsx
+
+node_modules/
+.env
+.env.*
+*.log
+*.pem
+*.key
+*.pfx
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db

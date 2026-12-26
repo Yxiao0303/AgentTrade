@@ -1,0 +1,75 @@
+[
+  {
+    "time": 1798307443049,
+    "model": "qwen3:8b",
+    "strategy": "direct",
+    "request": {
+      "task": "sensors",
+      "low": -10,
+      "high": 50,
+      "limit": 0.2,
+      "budget": 50,
+      "due": 30,
+      "raw": "",
+      "filename": "TI 温度传感器规格书",
+      "group": 0,
+      "amount": 2,
+      "custom": false,
+      "required": false
+    },
+    "content": "{\n  \"rows\": [\n    {\n      \"name\": \"TMP116\",\n      \"max\": 0.2,\n      \"verdict\": \"符合\"\n    },\n    {\n      \"name\": \"TMP116N\",\n      \"max\": 0.3,\n      \"verdict\": \"不满足要求\"\n    },\n    {\n      \"name\": \"TMP117\",\n      \"max\": 0.1,\n      \"verdict\": \"符合\"\n    }\n  ]\n}",
+    "elapsedMs": 18037,
+    "loadMs": 2596,
+    "promptTokens": 473,
+    "outputTokens": 106
+  },
+  {
+    "time": 1798307465015,
+    "model": "qwen3:8b",
+    "strategy": "evidence",
+    "request": {
+      "task": "sensors",
+      "low": -10,
+      "high": 50,
+      "limit": 0.2,
+      "budget": 50,
+      "due": 30,
+      "raw": "",
+      "filename": "TI 温度传感器规格书",
+      "group": 0,
+      "amount": 2,
+      "custom": false,
+      "required": false
+    },
+    "content": "{\n  \"rows\": [\n    {\n      \"name\": \"TMP116\",\n      \"basis\": \"[-10,50,0.2]\",\n      \"max\": 0.2,\n      \"verdict\": \"符合\"\n    },\n    {\n      \"name\": \"TMP116N\",\n      \"basis\": \"[-25,85,0.3]\",\n      \"max\": 0.3,\n      \"verdict\": \"不满足要求\"\n    },\n    {\n      \"name\": \"TMP117\",\n      \"basis\": \"[-40,70,0.15]\",\n      \"max\": 0.15,\n      \"verdict\": \"符合\"\n    }\n  ]\n}",
+    "elapsedMs": 21958,
+    "loadMs": 3,
+    "promptTokens": 537,
+    "outputTokens": 156
+  },
+  {
+    "time": 1798307487010,
+    "parentTime": 1798307465015,
+    "model": "qwen3:8b",
+    "strategy": "evidence",
+    "request": {
+      "task": "sensors",
+      "low": -10,
+      "high": 50,
+      "limit": 0.2,
+      "budget": 50,
+      "due": 30,
+      "raw": "",
+      "filename": "TI 温度传感器规格书",
+      "group": 0,
+      "amount": 2,
+      "custom": false,
+      "required": false
+    },
+    "content": "{\n  \"rows\": [\n    {\n      \"name\": \"TMP116\",\n      \"basis\": \"[-10,50,0.2]\",\n      \"max\": 0.2,\n      \"verdict\": \"符合\"\n    },\n    {\n      \"name\": \"TMP116N\",\n      \"basis\": \"[-40,125,0.4]\",\n      \"max\": 0.4,\n      \"verdict\": \"不满足要求\"\n    },\n    {\n      \"name\": \"TMP117\",\n      \"basis\": \"[-40,70,0.15]\",\n      \"max\": 0.15,\n      \"verdict\": \"符合\"\n    }\n  ]\n}",
+    "elapsedMs": 21592,
+    "loadMs": 3,
+    "promptTokens": 883,
+    "outputTokens": 157
+  }
+]
